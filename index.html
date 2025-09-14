@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Book Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <h2 class="logo">📚 My Library</h2>
+      <nav>
+        <ul>
+          <li><a href="#" class="active" data-section="home">Home</a></li>
+          <li><a href="#" data-section="books">Books</a></li>
+          <li><a href="#" data-section="add-book">Add Book</a></li>
+          <li><a href="#" data-section="history">History</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section id="home" class="section active">
+        <h1>Welcome to Your Library</h1>
+        <p>Manage your collection, track borrowing history, and organize your reading.</p>
+      </section>
+      <section id="books" class="section">
+        <div class="books-header">
+          <input type="text" id="searchInput" placeholder="Search books...">
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="fiction">Fiction</option>
+            <option value="nonfiction">Non-Fiction</option>
+            <option value="science">Science</option>
+            <option value="history">History</option>
+          </select>
+        </div>
+        <div id="bookList" class="book-grid"></div>
+      </section>
+
+      <section id="add-book" class="section">
+        <h2>Add a New Book</h2>
+        <form id="bookForm">
+          <input type="text" id="title" placeholder="Book Title" required>
+          <input type="text" id="author" placeholder="Author" required>
+          <select id="category" required>
+            <option value="">Select Category</option>
+            <option value="fiction">Fiction</option>
+            <option value="nonfiction">Non-Fiction</option>
+            <option value="science">Science</option>
+            <option value="history">History</option>
+          </select>
+          <input type="text" id="cover" placeholder="Cover Image URL (optional)">
+          <button type="submit">Add Book</button>
+        </form>
+      </section>
+
+      <section id="history" class="section">
+        <h2>Borrowing History</h2>
+        <ul id="historyList" class="history-list"></ul>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
